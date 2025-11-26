@@ -1,0 +1,23 @@
+# Build output
+Debug/
+Release/
+
+# Eclipse / STM32CubeIDE
+.metadata/
+.settings/
+
+# System files
+*.swp
+*.bak
+*~
+
+# Generated build files
+*.o
+*.d
+*.elf
+*.map
+*.hex
+*.bin
+
+# CubeMX temporary
+*.ioc~
